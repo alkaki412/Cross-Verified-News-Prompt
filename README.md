@@ -1,6 +1,6 @@
 # 📰 Cross-Verified Daily News Brief
 ### An AI prompt that only reports news confirmed by 3+ credible sources
-**برومبت أخبار يومي ما يعطيك إلا الخبر اللي اتفقت عليه 3 مصادر موثوقة أو أكثر**
+[🇸🇦 العربية](README.ar.md) | 🇬🇧 English
 
 ![Prompt Engineering](https://img.shields.io/badge/Prompt-Engineering-blue) ![Works with](https://img.shields.io/badge/Works%20with-ChatGPT%20%7C%20Claude%20%7C%20Gemini-green) ![LinkedIn](https://img.shields.io/badge/LinkedIn-2%2C000%2B%20views-0A66C2)
 
